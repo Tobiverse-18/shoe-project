@@ -1,0 +1,262 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: yellow;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin: 0 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f04e23;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: url("images/feem_6B0FE_IMG_7537_edited.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 100px;
+  color: #fff;
+}
+
+.hero-content p {
+  margin-top: 20px;
+  font-size: 30px;
+  color: yellow;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: #f04e23;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  transition: background 0.3s;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  background: #c63a18;
+}
+
+/* Sneakers Section */
+.sneakers {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.sneaker-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.sneaker-card {
+  background: #111;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.sneaker-card:hover {
+  transform: translateY(-5px);
+}
+
+.sneaker-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.sneaker-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #fff;
+}
+
+.sneaker-card p {
+  font-weight: bold;
+  color: #f04e23;
+}
+
+/* Reviews */
+.reviews {
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #111;
+}
+
+.review {
+  display: none;
+  font-style: italic;
+}
+
+.review.active {
+  display: block;
+}
+
+.review h4 {
+  margin-top: 1rem;
+  color: #f04e23;
+}
+
+/* About */
+.about {
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #000;
+}
+
+.about p {
+  max-width: 600px;
+  margin: 1rem auto;
+  color: #ccc;
+}
+
+/* Contact */
+.contact {
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #111;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+.contact input,
+.contact textarea {
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 4px;
+}
+
+.contact button {
+  margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #000;
+  color: #777;
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 100px;
+  right: 30px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-float img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #111;
+    width: 200px;
+    flex-direction: column;
+    display: none;
+  }
+
+  .nav-links li {
+    margin: 1rem 0;
+  }
+
+  .hero-content h1 {
+  font-size: 38px;
+  color: #fff;
+  }
+
+ .hero-content p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: yellow;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .sneaker-grid {
+    grid-template-columns: 1fr;
+  }
+}
